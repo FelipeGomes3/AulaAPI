@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\controllers\\exerciciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:controllers\\exerciciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\controllers\\planocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:controllers\\planocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\models\\exercicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:models\\exercicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\models\\plano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:models\\plano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|c:\\users\\2024102060028\\downloads\\aulaapi\\aulaapi\\aulaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C5BA021D-B790-44C6-9AF5-B1669DA95010}|AulaAPI.csproj|solutionrelative:aulaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExercicioController.cs",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Controllers\\ExercicioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExercicioController.cs",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Controllers\\ExercicioController.cs",
+              "RelativeToolTip": "Controllers\\ExercicioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:14:50.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlanoController.cs",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Controllers\\PlanoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PlanoController.cs",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Controllers\\PlanoController.cs",
+              "RelativeToolTip": "Controllers\\PlanoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:42:35.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Exercicio.cs",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Models\\Exercicio.cs",
+              "RelativeDocumentMoniker": "Models\\Exercicio.cs",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Models\\Exercicio.cs",
+              "RelativeToolTip": "Models\\Exercicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:09:08.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Plano.cs",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Models\\Plano.cs",
+              "RelativeDocumentMoniker": "Models\\Plano.cs",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Models\\Plano.cs",
+              "RelativeToolTip": "Models\\Plano.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:36:20.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:32:09.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T00:23:59.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:17:44.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AulaAPI",
+              "DocumentMoniker": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\AulaAPI.csproj",
+              "RelativeDocumentMoniker": "AulaAPI.csproj",
+              "ToolTip": "C:\\Users\\2024102060028\\Downloads\\AulaAPI\\AulaAPI\\AulaAPI.csproj",
+              "RelativeToolTip": "AulaAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T00:16:35.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
